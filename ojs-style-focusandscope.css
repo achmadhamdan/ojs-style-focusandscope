@@ -1,0 +1,207 @@
+:root {
+    --warna-utama: #1a3e6f;
+    --warna-aksen: #e74c3c;
+    --warna-gelap: #2c3e50;
+    --warna-terang: #ecf0f1;
+    --warna-abu: #95a5a6;
+    --warna-teks: #333;
+    --warna-latar: #f8f9fa;
+    --bayangan: 0 10px 20px rgba(0,0,0,0.1);
+    --transisi: all 0.3s ease;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: var(--warna-teks);
+    background-color: var(--warna-latar);
+    padding: 0;
+    margin: 0;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+
+
+/* Page Title */
+.judul-halaman {
+    text-align: center;
+    margin-bottom: 40px;
+    position: relative;
+    padding-bottom: 15px;
+}
+
+.judul-halaman h1 {
+    font-size: 2.2rem;
+    color: var(--warna-utama);
+    margin-bottom: 10px;
+}
+
+.judul-halaman p {
+    color: var(--warna-abu);
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.judul-halaman::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100px;
+    height: 4px;
+    background: var(--warna-aksen);
+    border-radius: 2px;
+}
+
+/* Focus & Scope Grid */
+.grid-focus {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 25px;
+    margin-bottom: 50px;
+}
+
+.kategori-focus {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: var(--bayangan);
+    transition: var(--transisi);
+}
+
+.kategori-focus:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+}
+
+.header-kategori {
+    color: white;
+    padding: 20px;
+    position: relative;
+}
+
+.manufacturing {
+    background: linear-gradient(to right, #1a3e6f, #3498db);
+}
+
+.electronics {
+    background: linear-gradient(to right, #2980b9, #2ecc71);
+}
+
+.energy {
+    background: linear-gradient(to right, #e74c3c, #f39c12);
+}
+
+.automotive {
+    background: linear-gradient(to right, #9b59b6, #34495e);
+}
+
+.multidisciplinary {
+    background: linear-gradient(to right, #16a085, #27ae60);
+}
+
+.icon-kategori {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    font-size: 2rem;
+    opacity: 0.2;
+}
+
+.header-kategori h2 {
+    font-size: 1.4rem;
+    margin: 0;
+    padding-right: 50px;
+}
+
+.daftar-topik {
+    padding: 20px;
+}
+
+.daftar-topik ul {
+    list-style-type: none;
+}
+
+.daftar-topik li {
+    padding: 10px 0;
+    border-bottom: 1px solid #eee;
+    position: relative;
+    padding-left: 25px;
+}
+
+.daftar-topik li:last-child {
+    border-bottom: none;
+}
+
+.daftar-topik li::before {
+    content: "•";
+    color: var(--warna-aksen);
+    font-weight: bold;
+    position: absolute;
+    left: 0;
+    font-size: 1.2rem;
+}
+
+/* Call to Action */
+.cta-section {
+    background: linear-gradient(135deg, var(--warna-utama) 0%, #2c3e50 100%);
+    color: white;
+    padding: 50px 30px;
+    text-align: center;
+    border-radius: 10px;
+    margin-bottom: 50px;
+    box-shadow: var(--bayangan);
+}
+
+.cta-section h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+.cta-section p {
+    max-width: 700px;
+    margin: 0 auto 30px;
+    opacity: 0.9;
+}
+
+.tombol {
+    display: inline-block;
+    background-color: var(--warna-aksen);
+    color: white;
+    padding: 12px 30px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: var(--transisi);
+    box-shadow: 0 4px 10px rgba(231, 76, 60, 0.4);
+}
+
+.tombol:hover {
+    background-color: #c0392b;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(231, 76, 60, 0.5);
+}
+
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .grid-focus {
+        grid-template-columns: 1fr;
+    }
+    
+    .judul-halaman h1 {
+        font-size: 1.8rem;
+    }
+}
